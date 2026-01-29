@@ -33,5 +33,5 @@
 
 | Ingredient | Quantity |
 | :--- | :--- |
-| [Kyber Crystal](Items#kyber-crystal) | 1 |
+| [Kyber Crystal](Materials-&-Parts#kyber-crystals) | 1 |
 | LightSaber Hilt | 1 |
