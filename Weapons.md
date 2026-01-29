@@ -6,6 +6,16 @@
 ## Overview
 *An elegant weapon for a more civilized age.*
 
+## Hilts
+*List of currently available hilts*
+
+* Darth Vader
+* Anakin Skywalker
+* Luke Skywalker
+* ObiWan Kenobi
+* Darth Revan
+* Darksaber
+
 ## Stats
 | Stat | Value | Notes |
 | :--- | :--- | :--- |
