@@ -2,7 +2,6 @@
 
 <img width="656" height="400" alt="image" src="https://github.com/user-attachments/assets/7b034212-7f3d-4c35-b956-112a5de36341" />
 
-
 ## Overview
 *An elegant weapon for a more civilized age.*
 
